@@ -33,3 +33,6 @@ deconvolution variant. They are kept for transparency.
 ## Notes
 Input paths, sample sheets and reference panels are given as command-line arguments or environment variables
 (`WORK_ROOT`, `OUT_ROOT`, `TBS_SAMPLE_SHEET`). No owner information or credentials are included.
+
+## License
+MIT (see `LICENSE`).
